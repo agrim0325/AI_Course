@@ -1,5 +1,8 @@
 # AI Course Labs (CS F407)
 
+**Created and maintained by:** Agrim Agarwal  
+**Student ID:** 2024AAPS0751G
+
 This repository contains laboratory implementations and coursework for the **Artificial Intelligence (CS F407)** course.
 
 ## Lab Modules
@@ -16,7 +19,6 @@ This repository contains laboratory implementations and coursework for the **Art
 
 ```text
 AI-Course-Labs/
-│
 ├── AR/
 ├── Agents/
 ├── BN/
@@ -26,7 +28,6 @@ AI-Course-Labs/
 ├── RL/
 │   ├── Agrim_Agarwal_RL_Lab.ipynb
 │   └── README.txt
-│
 └── README.md
 ```
 
@@ -35,4 +36,3 @@ AI-Course-Labs/
 Each module contains its corresponding Python implementations, Jupyter notebooks, and supporting documentation or lab reports, where applicable.
 
 The repository covers topics ranging from classical AI techniques such as logical reasoning and search algorithms to probabilistic models, neural networks, transformers, and reinforcement learning.
-
